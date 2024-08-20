@@ -1,6 +1,6 @@
 # KU Polls Project Plan 
 
-Author:  Rattapoom P.
+Author:  Rattapoom P. <br>
 Revised: 20 Aug 2024
 
 ## Statement of Work
