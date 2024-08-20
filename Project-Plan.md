@@ -11,7 +11,7 @@ on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+The development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
 
@@ -25,7 +25,7 @@ Project documents include:
 - Summary of Retrospectives
 - Software design documents
 
-Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
+Tasks and other work for each iteration are recorded in a GitHub Project attached to the repository. The GitHub Project contains a Task Board for each iteration. 
 
 GitHub issue tracker is used to record defects and other issues. 
 
@@ -38,14 +38,14 @@ Each iteration starts on Monday and ends on Sunday.
 - Major work for the iteration is defined and recorded in the Iteration Plan.
 - The application design is reviewed and revised (if needed) for new features to be added. 
 - The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
-- Tasks are defined and written in the Project Backlog on Github.
-- A Github *Task Board* for this iteration is created to track work in this iteration.
-- *Github Flow* is used to manage code. 
+- Tasks are defined and written in the Project Backlog on GitHub.
+- A GitHub *Task Board* for this iteration is created to track work in this iteration.
+- *GitHub Flow* is used to manage code. 
   - For each iteration a new branch is created from `main` and work is committed to that branch.
   - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
-  - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. *Note: Github can do both of these in one click.*
-- Defects and other issues are recorded in a Github *Issue Tracker*.
-  - *Note: Github can automatically add Tasks to the issue tracker, too.*
+  - When the work is satisfactory, the branch is merged into `main` and the Pull Request is closed. *Note: GitHub can do both of these in one click.*
+- Defects and other issues are recorded in a GitHub *Issue Tracker*.
+  - *Note: GitHub can automatically add Tasks to the issue tracker, too.*
 
 ## Technology and Tools
 
@@ -60,7 +60,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Learn fundamentals of creating a web application using Django. |
+|     1     | Learn the fundamentals of creating a web application using Django. |
 |           | App displays a list of recent poll questions. |
 |           | Detail page for each poll question displays the question and a list of choices.|
 |           | Visitors can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
@@ -70,7 +70,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
 |           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
-|           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
+|           | Unit tests and code coverage are run automatically when new code is pushed to GitHub. |
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
@@ -85,13 +85,13 @@ Each iteration starts on Monday and ends on Sunday.
 |:---------:|-----------|
 |     1     | Application displays a list of active poll questions and detail pages with the choices available for each question. |
 |           | A visitor can select and submit a choice ("vote") for a poll question. |
-|           | Application correctly shows total "votes" for each choice in each poll. The results are persistent across app restarts. |
+|           | Application correctly shows the total "votes" for each choice in each poll. The results are persistent across app restarts. |
 |           | Domain model established and recorded in wiki as a UML diagram. |
 |     2     | Navigation links allow access to any page without using browser "back" button. |
 |           | A visitor can view poll results without voting. |
-|           | Sensitive configuration parameters and secret can be modified without changing the source code. |
+|           | Sensitive configuration parameters and secrets can be modified without changing the source code. |
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
-|     4     | Application runs on platforms meeting the software requrements. |
+|     4     | Application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
