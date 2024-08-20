@@ -1,3 +1,8 @@
+# KU Polls Requirements
+
+Author:  Rattapoom P. <br>
+Revised: 20 Aug 2024
+
 ## Functional Requirements
 - Users should create multiple-choice polls
 - Users should vote on polls
