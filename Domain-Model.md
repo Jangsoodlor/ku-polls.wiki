@@ -7,6 +7,7 @@ Question is the question class. Choice is a class for question.
 
 ```
 def votes(choice:Choice, username:Str) -> int:
+    """Return the total number of votes for a choice."""
     vote = Vote.objects.get(choice=choice)
     if username not in vote.voters:
         vote.count += 1
