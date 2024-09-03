@@ -4,3 +4,12 @@ Question is the question class. Choice is a class for question.
 
 ## Iteration 3 Domain Model
 ![iteration-3-model](https://files.catbox.moe/u8mmgg.png)
+
+```
+def votes(choice:Choice, username:Str) -> int:
+    vote = Vote.objects.get(choice=choice)
+    if username not in vote.voters:
+        vote.count += 1
+        vote.voters.append(username)
+```
+    
