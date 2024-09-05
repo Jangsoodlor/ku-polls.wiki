@@ -4,7 +4,7 @@ The goal of this iteration is to implement an authentication system. Only authen
 ## Milestones
 1. The login page and logout button are implemented
 2. Mechanisms to prevent unauthenticated visitors from voting are implemented
-3. The radio button on the details page is automatically selected to match the user's last vote if there are any
+3. The radio button on the details page is automatically selected to match the user's last vote if there is any
 4. Users can change the vote
 5. Have visual confirmation after the user votes in a poll.
 
@@ -14,7 +14,7 @@ The goal of this iteration is to implement an authentication system. Only authen
 3. Users must be able to change their vote during the voting period
 4. A link for “Login” or “Logout” is shown on all web pages
 5. There is a visual confirmation after the users voted on a poll
-6. The radio button on the details page must be automatically selected to match the user's last vote if there are any
+6. The radio button on the details page must be automatically selected to match the user's last vote if there is any
 
 ## Glossary
 Visitor - an unauthenticated person who visits the website.
