@@ -17,5 +17,5 @@ The goal of this iteration is to implement an authentication system. Only authen
 6. The radio button on the details page must be automatically selected to match the user's last vote if there is any
 
 ## Glossary
-Visitor - an unauthenticated person who visits the website.
+Visitor - an unauthenticated person who visits the website. <br>
 User - an authenticated visitor.
