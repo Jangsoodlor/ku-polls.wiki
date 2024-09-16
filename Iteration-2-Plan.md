@@ -13,6 +13,7 @@ The goal of this iteration is to add the poll's option to have an end date. As w
 3. Visitors will be redirected to the poll's index page when accessing the base URL
 4. Visitors can go back to the index page from the detail and the result page by clicking “Back to List of Polls” link
 5. Visitors who try to access closed polls or polls that aren't published yet will be redirected back to the index page
+6. Users can navigate between pages without relying on the browser's back and forward buttons
 
 # Acceptance Criteria
 1. Users must not be able to vote after the question's end date
