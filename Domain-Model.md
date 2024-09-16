@@ -7,12 +7,12 @@ Question is the question class. Choice is a class for question.
 ## Iteration 3 Domain Model
 ![Iteration 3 Model](https://github.com/user-attachments/assets/4665e981-8837-480c-813f-b6078a76e977)
 
+### Code for votes
 ```
-def votes(choice:Choice, username:Str) -> int:
-    """Return the total number of votes for a choice."""
-    vote = Vote.objects.get(choice=choice)
-    if username not in vote.voters:
-        vote.count += 1
-        vote.voters.append(username)
+    @property
+    def votes(self):
+        """Return the vote of this choice."""
+        return self.vote_set.count()
 ```
-    
+
+self.vote_set is all the votes which have this choice as an attribute. We're using Django's reverse lookup function to get the vote queryset. count() means count the items in the queryset
